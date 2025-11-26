@@ -1,2 +1,2 @@
-# 25-11-2025
-Maximo y minimo en un array. Divide y vencerás
+# EntregaDyV
+el divide y venceras es n logn porque divide el problema en mitades recursivamente y al combinar solo revisa los puntos cercanos, evitando comparar todos los pares. Así, en lugar de hacer ~n² comparaciones, hace ~n comparaciones por cada nivel de división, y como hay log n niveles, la complejidad total baja a O(n log n).
